@@ -3,11 +3,11 @@ You will practice writing SELECT, WHERE, ORDER BY, and LIMIT clauses.
 
 What This Task Includes
 
-  CREATE TABLE statements
-  INSERT statements to add data
-  SELECT queries such as:
-  SELECT *
-  Selecting specific columns
-  Using WHERE, AND, OR, LIKE, BETWEEN
-  Sorting with ORDER BY
-  Restricting results using LIMIT
+  CREATE TABLE statements,
+  INSERT statements to add data,
+  SELECT queries such as:,
+  SELECT *,
+  Selecting specific columns,
+  Using WHERE, AND, OR, LIKE, BETWEEN,
+  Sorting with ORDER BY,
+  Restricting results using LIMIT.
